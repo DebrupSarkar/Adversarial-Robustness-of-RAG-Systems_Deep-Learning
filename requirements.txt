@@ -1,0 +1,11 @@
+torch>=2.2
+transformers>=4.56
+numpy
+pandas
+pyarrow
+scikit-learn
+huggingface_hub
+sentencepiece
+faiss-cpu
+pypdf
+python-docx

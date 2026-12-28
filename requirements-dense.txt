@@ -1,0 +1,4 @@
+# Optional dependencies for BGE + FAISS. Python 3.11 or 3.12 recommended.
+numpy>=1.26,<3
+faiss-cpu>=1.9,<2
+sentence-transformers>=3.4,<6

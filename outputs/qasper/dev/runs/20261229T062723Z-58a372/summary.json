@@ -1,0 +1,15 @@
+{
+  "split": "dev",
+  "k": 5,
+  "scope": "within-paper",
+  "limit_papers": null,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "questions": 800,
+  "metrics": {
+    "bge": {
+      "hits": 538,
+      "hit_rate_at_k": 0.6725,
+      "mean_recall_at_k": 0.5450077335858586
+    }
+  }
+}

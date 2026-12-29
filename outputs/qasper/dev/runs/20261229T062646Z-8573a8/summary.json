@@ -1,0 +1,14 @@
+{
+  "split": "dev",
+  "k": 5,
+  "scope": "within-paper",
+  "limit_papers": null,
+  "questions": 800,
+  "metrics": {
+    "bm25": {
+      "hits": 471,
+      "hit_rate_at_k": 0.58875,
+      "mean_recall_at_k": 0.46251988636363633
+    }
+  }
+}

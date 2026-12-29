@@ -1,0 +1,26 @@
+{
+  "split": "dev",
+  "k": 5,
+  "scope": "within-paper",
+  "limit_papers": 3,
+  "encoder": "BAAI/bge-small-en-v1.5",
+  "questions": 9,
+  "metrics": {
+    "bm25": {
+      "hits": 5,
+      "hit_rate_at_k": 0.5555555555555556,
+      "mean_recall_at_k": 0.2916666666666667
+    },
+    "bge": {
+      "hits": 7,
+      "hit_rate_at_k": 0.7777777777777778,
+      "mean_recall_at_k": 0.5740740740740741
+    }
+  },
+  "paired_hits": {
+    "both_hit": 5,
+    "bm25_only": 0,
+    "bge_only": 2,
+    "both_miss": 2
+  }
+}
